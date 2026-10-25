@@ -1,0 +1,5 @@
+AWS EC2 is a cloud computing service.
+Git is used for version control.
+GitHub hosts Git repositories online.
+I am learning Git operations on AWS.
+This is my Experiment Number 9.
